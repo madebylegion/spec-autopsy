@@ -3,7 +3,7 @@ An autopsy table for AI-built code: it joins EARS specs, a code index, git histo
 Early build, made with Kiro (see `.kiro/`). Licence: MIT.
 
 - Live demo: https://madebylegion.github.io/spec-autopsy/
-- Demo video: {VIDEO_URL}
+- Demo video: https://youtu.be/_5HvY3yWgw8
 - Category: Kiroween 2026, Frankenstein.
 
 ## Run it
